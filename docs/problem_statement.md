@@ -44,9 +44,9 @@ The simulated interviews in [interview_insights_SIMULATED.md](interview_insights
 
 Two Reserve Bank of India documents published in December 2026 make *how* AI is used in credit a supervisory question, not just a productivity one:
 
-1. **RBI Guidance on Regulatory Principles for Model Risk Management, 2026** — 3 December 2026 (DoR.ORG.REC.271/26-01-001/2026-27). [Link](https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240).
+1. **RBI Guidance on Regulatory Principles for Model Risk Management, 2026** — 3 December 2026. 
    Expects a model inventory, independent validation before and after deployment, red-teaming (including override, suspension and kill-switch), ongoing monitoring including third-party models, fairness assessment, explainability with compensating controls for GenAI / agentic systems, human-in/on-the-loop and attention to automation bias. Applies to banks, all NBFC layers, AIFIs and others. **Housing finance companies are not named separately**; we *infer* they are covered as NBFCs under Scale Based Regulation — to be confirmed with compliance.
-2. **RBI Guidance on Responsible Adoption of AI in the Financial Sector, 2026** — 10 December 2026 (RBI/2026-27/327), voluntary for now. [Link](https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13782).
+2. **RBI Guidance on Responsible Adoption of AI in the Financial Sector, 2026** — 10 December 2026 , voluntary for now. 
    Its personal-loan example: AI makes a **recommendation** to an authorised credit officer, the final decision stays with the entity, AI does not approve or reject autonomously, the officer can question / reject / override, rollout is limited with adversarial testing, and loan categories revert to the conventional process if AI needs excessive correction.
 
 A copilot built from day one around *cited facts, deterministic rules and officer decision* is designed to support the expectations in both documents; alignment must be confirmed by the lender's compliance and model risk functions. It is also easier to validate than a general-purpose chatbot.
