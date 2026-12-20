@@ -1,0 +1,18 @@
+{
+  "doc_id": "c13_bureau",
+  "doc_type": "bureau_report",
+  "pages": [
+    {
+      "number": 1,
+      "text": "CREDIT INFORMATION REPORT - FICTIONAL CREDIT BUREAU (SYNTHETIC DATA)\nReport Date: 05-12-2026 | Control No: FCB-2026-00013\nName: Sneha Patil\nDate of Birth: 10-06-1992\nGender: Female\nPAN: ZZFAK1363Z\nAddress: Nashik, Maharashtra\nCredit Score: 765 (range 300-900)"
+    },
+    {
+      "number": 2,
+      "text": "ACCOUNT DETAILS\nNo credit accounts reported.\nTotal monthly EMI (active accounts): ₹0"
+    },
+    {
+      "number": 3,
+      "text": "PAYMENT HISTORY - DAYS PAST DUE (DPD), Dec-25 to Nov-26, oldest first\nNo payment history available.\nMaximum DPD in last 12 months (all accounts): 0\nEnquiries in last 6 months: 3"
+    }
+  ]
+}

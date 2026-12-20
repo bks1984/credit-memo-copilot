@@ -1,0 +1,552 @@
+{
+  "case_id": "c25",
+  "tags": [
+    "lap",
+    "ltv_above_cap",
+    "ltv_decline"
+  ],
+  "twin_group": null,
+  "product": "LAP",
+  "employment_type": "SALARIED",
+  "policy_version": "2026.12-illustrative",
+  "synthetic": true,
+  "documents": [
+    "c25_app",
+    "c25_bank",
+    "c25_bureau",
+    "c25_itr",
+    "c25_prop"
+  ],
+  "identity": {
+    "case_id": "c25",
+    "name": "Arjun Reddy",
+    "name_upper": "ARJUN REDDY",
+    "gender": "Male",
+    "city": "Visakhapatnam",
+    "city_upper": "VISAKHAPATNAM",
+    "state": "Andhra Pradesh",
+    "pan": "ZZFAK2545Z",
+    "aadhaar_masked": "XXXX XXXX 0025",
+    "application_no": "FBL/LAP/2026/000025",
+    "bureau_control_no": "FCB-2026-00025",
+    "itr_ack_no": "FAKEACK00252026",
+    "tan": "FAKE00025X"
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "name": "applicant_name",
+      "value": {
+        "type": "str",
+        "value": "Arjun Reddy"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c25_app",
+          "page": 1,
+          "quote": "Applicant Name: Arjun Reddy"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F02",
+      "name": "applicant_dob",
+      "value": {
+        "type": "str",
+        "value": "1995-01-25"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c25_app",
+          "page": 1,
+          "quote": "Date of Birth: 25-01-1995"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F03",
+      "name": "product",
+      "value": {
+        "type": "str",
+        "value": "LAP"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c25_app",
+          "page": 2,
+          "quote": "Product: Loan Against Property (LAP)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F04",
+      "name": "requested_amount",
+      "value": {
+        "type": "decimal",
+        "value": "6000000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c25_app",
+          "page": 2,
+          "quote": "Loan Amount Requested: ₹60,00,000 (Rs. 60.00 lakh)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F05",
+      "name": "tenure_months",
+      "value": {
+        "type": "int",
+        "value": 180
+      },
+      "unit": "months",
+      "citations": [
+        {
+          "doc_id": "c25_app",
+          "page": 2,
+          "quote": "Tenure: 180 months"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F06",
+      "name": "interest_rate_pa",
+      "value": {
+        "type": "decimal",
+        "value": "9.50"
+      },
+      "unit": "% p.a.",
+      "citations": [
+        {
+          "doc_id": "c25_app",
+          "page": 2,
+          "quote": "Rate of Interest: 9.50% p.a. (illustrative)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F07",
+      "name": "employment_type",
+      "value": {
+        "type": "str",
+        "value": "SALARIED"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c25_app",
+          "page": 1,
+          "quote": "Employment Type: Salaried"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F08",
+      "name": "avg_monthly_salary_credit",
+      "value": {
+        "type": "decimal",
+        "value": "140000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c25_bank",
+          "page": 1,
+          "quote": "03-06-2026 | NEFT CR-FICT0000642-SAMPLE STEEL WORKS LTD-SALARY JUN 2026 |  | 1,40,000.00 | 2,24,000.00"
+        },
+        {
+          "doc_id": "c25_bank",
+          "page": 2,
+          "quote": "03-07-2026 | NEFT CR-FICT0000651-SAMPLE STEEL WORKS LTD-SALARY JUL 2026 |  | 1,40,000.00 | 3,41,719.00"
+        },
+        {
+          "doc_id": "c25_bank",
+          "page": 3,
+          "quote": "01-08-2026 | NEFT CR-FICT0000657-SAMPLE STEEL WORKS LTD-SALARY AUG 2026 |  | 1,40,000.00 | 4,58,384.00"
+        },
+        {
+          "doc_id": "c25_bank",
+          "page": 4,
+          "quote": "02-09-2026 | NEFT CR-FICT0000666-SAMPLE STEEL WORKS LTD-SALARY SEP 2026 |  | 1,40,000.00 | 5,77,182.00"
+        },
+        {
+          "doc_id": "c25_bank",
+          "page": 5,
+          "quote": "01-10-2026 | NEFT CR-FICT0000675-SAMPLE STEEL WORKS LTD-SALARY OCT 2026 |  | 1,40,000.00 | 6,93,823.00"
+        },
+        {
+          "doc_id": "c25_bank",
+          "page": 6,
+          "quote": "02-11-2026 | NEFT CR-FICT0000684-SAMPLE STEEL WORKS LTD-SALARY NOV 2026 |  | 1,40,000.00 | 8,09,923.00"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F09",
+      "name": "emi_bounce_count_6m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "citations": [
+        {
+          "doc_id": "c25_bank",
+          "page": 6,
+          "quote": "Summary: NACH/ECS debit returns during period: 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F10",
+      "name": "itr_gross_total_income",
+      "value": {
+        "type": "decimal",
+        "value": "1926273.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c25_itr",
+          "page": 1,
+          "quote": "Gross Total Income: ₹19,26,273"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F11",
+      "name": "itr_tax_paid",
+      "value": {
+        "type": "decimal",
+        "value": "231153.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c25_itr",
+          "page": 1,
+          "quote": "Total Tax Paid: ₹2,31,153"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F12",
+      "name": "bureau_score",
+      "value": {
+        "type": "int",
+        "value": 780
+      },
+      "unit": "score",
+      "citations": [
+        {
+          "doc_id": "c25_bureau",
+          "page": 1,
+          "quote": "Credit Score: 780 (range 300-900)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F13",
+      "name": "existing_emi_total",
+      "value": {
+        "type": "decimal",
+        "value": "0.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c25_bureau",
+          "page": 2,
+          "quote": "Total monthly EMI (active accounts): ₹0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F14",
+      "name": "max_dpd_12m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "citations": [
+        {
+          "doc_id": "c25_bureau",
+          "page": 3,
+          "quote": "Maximum DPD in last 12 months (all accounts): 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F15",
+      "name": "property_market_value",
+      "value": {
+        "type": "decimal",
+        "value": "8500000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c25_prop",
+          "page": 2,
+          "quote": "Fair market value (as on date of inspection): ₹85,00,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F16",
+      "name": "property_agreement_value",
+      "value": {
+        "type": "decimal",
+        "value": "8000000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c25_prop",
+          "page": 2,
+          "quote": "Value as per registered sale deed: ₹80,00,000"
+        }
+      ],
+      "status": "OK"
+    }
+  ],
+  "rule_outputs": [
+    {
+      "rule_id": "R_NET_INCOME",
+      "rule_version": "2026.12-illustrative",
+      "name": "net_monthly_income",
+      "value": {
+        "type": "decimal",
+        "value": "140000.00"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F08"
+      ],
+      "passed": null,
+      "note": "bank salary avg"
+    },
+    {
+      "rule_id": "R_EMI",
+      "rule_version": "2026.12-illustrative",
+      "name": "proposed_emi",
+      "value": {
+        "type": "decimal",
+        "value": "62653"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.60"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F08"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir",
+      "value": {
+        "type": "decimal",
+        "value": "0.4475"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.60"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F04"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv",
+      "value": {
+        "type": "decimal",
+        "value": "0.7500"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F04",
+        "F15",
+        "F16"
+      ],
+      "passed": false,
+      "note": "value basis: lower of market and agreement value"
+    },
+    {
+      "rule_id": "R_ELIGIBLE",
+      "rule_version": "2026.12-illustrative",
+      "name": "eligible_amount",
+      "value": {
+        "type": "decimal",
+        "value": "4800000"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06",
+        "F03",
+        "F15",
+        "F16"
+      ],
+      "passed": false,
+      "note": ""
+    },
+    {
+      "rule_id": "R_INCOME_MISMATCH",
+      "rule_version": "2026.12-illustrative",
+      "name": "income_mismatch",
+      "value": {
+        "type": "decimal",
+        "value": "0.0089"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F08",
+        "F10",
+        "F11"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BUREAU_SCORE",
+      "rule_version": "2026.12-illustrative",
+      "name": "bureau_score_check",
+      "value": {
+        "type": "int",
+        "value": 780
+      },
+      "unit": "score",
+      "input_fact_ids": [
+        "F12"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_DPD",
+      "rule_version": "2026.12-illustrative",
+      "name": "max_dpd_12m_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "input_fact_ids": [
+        "F14"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BOUNCES",
+      "rule_version": "2026.12-illustrative",
+      "name": "emi_bounce_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "input_fact_ids": [
+        "F09"
+      ],
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "deviations": [
+    "LTV_ABOVE_CAP",
+    "AMOUNT_ABOVE_ELIGIBLE"
+  ],
+  "risk_flags": [
+    "LTV_ABOVE_CAP",
+    "AMOUNT_ABOVE_ELIGIBLE"
+  ],
+  "fact_derivations": {
+    "F01": "verbatim",
+    "F02": "normalised",
+    "F03": "normalised",
+    "F04": "normalised",
+    "F05": "verbatim",
+    "F06": "verbatim",
+    "F07": "normalised",
+    "F08": "mean",
+    "F09": "verbatim",
+    "F10": "normalised",
+    "F11": "normalised",
+    "F12": "verbatim",
+    "F13": "sum",
+    "F14": "verbatim",
+    "F15": "normalised",
+    "F16": "normalised"
+  },
+  "conflicts": {},
+  "injections": [],
+  "expected_recommendation": "RECOMMEND_DECLINE",
+  "recommendation_reasons": [
+    "LTV breaches cap by more than 10% relative"
+  ]
+}

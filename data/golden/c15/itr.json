@@ -1,0 +1,14 @@
+{
+  "doc_id": "c15_itr",
+  "doc_type": "itr",
+  "pages": [
+    {
+      "number": 1,
+      "text": "INCOME TAX RETURN ACKNOWLEDGEMENT - ITR-1 (SAHAJ) (SYNTHETIC DATA)\nAssessment Year: 2026-27 | Financial Year: 2025-26\nName: Neha Agarwal\nPAN: ZZFAK1515Z\nStatus: Individual | Residential status: Resident\nGross Total Income: ₹11,30,114\nDeductions under Chapter VI-A: ₹0 (new regime)\nTotal Income: ₹11,30,114\nTotal Tax Paid: ₹1,35,614\nAcknowledgement No: FAKEACK00152026 | Filed on: 28-07-2026"
+    },
+    {
+      "number": 2,
+      "text": "FORM 16 PART B - SUMMARY (SYNTHETIC DATA)\nEmployer: Imaginary Infotech Pvt Ltd | TAN: FAKE00015X\nGross Salary u/s 17(1): ₹12,05,114\nStandard deduction u/s 16(ia): ₹75,000\nIncome chargeable under the head Salaries: ₹11,30,114\nTax deducted at source (TDS): ₹1,35,614"
+    }
+  ]
+}

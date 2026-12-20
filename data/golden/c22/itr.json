@@ -1,0 +1,14 @@
+{
+  "doc_id": "c22_itr",
+  "doc_type": "itr",
+  "pages": [
+    {
+      "number": 1,
+      "text": "INCOME TAX RETURN ACKNOWLEDGEMENT - ITR-3 (SYNTHETIC DATA)\nAssessment Year: 2026-27 | Financial Year: 2025-26\nName: Imran Shaikh\nPAN: ZZFAK2212Z\nStatus: Individual | Residential status: Resident\nGross Total Income: ₹24,00,000\nDeductions under Chapter VI-A: ₹0 (new regime)\nTotal Income: ₹24,00,000\nTotal Tax Paid: ₹3,60,000\nAcknowledgement No: FAKEACK00222026 | Filed on: 28-07-2026"
+    },
+    {
+      "number": 2,
+      "text": "ITR-3 SCHEDULE BP / P&L SUMMARY (SYNTHETIC DATA)\nBusiness: Pretend Print House\nGross receipts from business: ₹74,16,000\nExpenses: ₹50,16,000\nProfits and gains of business or profession: ₹24,00,000\nIncome from other sources: ₹0"
+    }
+  ]
+}

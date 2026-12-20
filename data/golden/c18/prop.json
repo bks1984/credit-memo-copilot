@@ -1,0 +1,14 @@
+{
+  "doc_id": "c18_prop",
+  "doc_type": "property_valuation",
+  "pages": [
+    {
+      "number": 1,
+      "text": "PROPERTY VALUATION REPORT (SYNTHETIC DATA)\nValuer: Fictional Valuers & Associates (empanelled - fictional)\nDate of inspection: 02-12-2026\nProperty address: Unit 6C, Fictional Heights, Lucknow, Uttar Pradesh\nOwner / Purchaser: Ayesha Siddiqui\nProperty type: Residential flat | Carpet area: 930 sq ft\nAge of building: 6 years"
+    },
+    {
+      "number": 2,
+      "text": "VALUATION SUMMARY\nFair market value (as on date of inspection): ₹45,00,000\nAgreement value / cost as per sale agreement: ₹44,00,000\nDistress sale value: ₹35,20,000\nValuer remarks: Clear marketable title assumed; synthetic report for testing."
+    }
+  ]
+}

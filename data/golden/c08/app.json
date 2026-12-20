@@ -1,0 +1,14 @@
+{
+  "doc_id": "c08_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/HL/2026/000008\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Meera Pillai\nGender: Female\nDate of Birth: 26-08-1995\nPAN: ZZFAK0818Z\nAadhaar (masked): XXXX XXXX 0008\nResidential Address: Flat 30, Fictional Residency, Coimbatore, Tamil Nadu\nEmployment Type: Salaried\nEmployer: Notreal Logistics Pvt Ltd\nYears with current employer: 2"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Home Loan (HL)\nLoan Amount Requested: ₹30,00,000 (Rs. 30.00 lakh)\nTenure: 240 months\nRate of Interest: 8.50% p.a. (illustrative)\nPurpose: Purchase of residential flat\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR / Form 16; Property valuation report\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

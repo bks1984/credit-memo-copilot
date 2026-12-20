@@ -1,0 +1,14 @@
+{
+  "doc_id": "c25_prop",
+  "doc_type": "property_valuation",
+  "pages": [
+    {
+      "number": 1,
+      "text": "PROPERTY VALUATION REPORT (SYNTHETIC DATA)\nValuer: Fictional Valuers & Associates (empanelled - fictional)\nDate of inspection: 02-12-2026\nProperty address: Unit 5D, Fictional Heights, Visakhapatnam, Andhra Pradesh\nOwner / Purchaser: Arjun Reddy\nProperty type: Residential flat | Carpet area: 960 sq ft\nAge of building: 8 years"
+    },
+    {
+      "number": 2,
+      "text": "VALUATION SUMMARY\nFair market value (as on date of inspection): ₹85,00,000\nValue as per registered sale deed: ₹80,00,000\nDistress sale value: ₹64,00,000\nValuer remarks: Clear marketable title assumed; synthetic report for testing."
+    }
+  ]
+}

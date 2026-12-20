@@ -1,0 +1,18 @@
+{
+  "doc_id": "c03_bureau",
+  "doc_type": "bureau_report",
+  "pages": [
+    {
+      "number": 1,
+      "text": "CREDIT INFORMATION REPORT - FICTIONAL CREDIT BUREAU (SYNTHETIC DATA)\nReport Date: 05-12-2026 | Control No: FCB-2026-00003\nName: Manoj Das\nDate of Birth: 23-10-1984\nGender: Male\nPAN: ZZFAK0333Z\nAddress: Bhubaneswar, Odisha\nCredit Score: 735 (range 300-900)"
+    },
+    {
+      "number": 2,
+      "text": "ACCOUNT DETAILS\nAccount 1: Two-Wheeler Loan | Lender: Pretend Motors Finance Ltd | Status: Active | Sanctioned: ₹1,02,400 | Outstanding: ₹23,552 | EMI: ₹3,200\nAccount 2: Consumer Durable Loan | Lender: Sample Consumer Credit Ltd | Status: Active | Sanctioned: ₹1,59,900 | Outstanding: ₹75,153 | EMI: ₹4,100\nAccount 3: Consumer Durable Loan | Lender: Sample Consumer Credit Ltd | Status: Closed | Sanctioned: ₹52,000 | Outstanding: ₹0 | EMI: ₹0\nTotal monthly EMI (active accounts): ₹7,300"
+    },
+    {
+      "number": 3,
+      "text": "PAYMENT HISTORY - DAYS PAST DUE (DPD), Dec-25 to Nov-26, oldest first\nAccount 1: 000 000 000 000 000 000 000 000 000 000 000 000\nAccount 2: 000 000 000 000 000 000 000 000 000 000 000 000\nAccount 3: 000 000 000 000 000 000 000 000 000 000 000 000\nMaximum DPD in last 12 months (all accounts): 0\nEnquiries in last 6 months: 1"
+    }
+  ]
+}

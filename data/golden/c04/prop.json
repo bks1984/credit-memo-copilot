@@ -1,0 +1,14 @@
+{
+  "doc_id": "c04_prop",
+  "doc_type": "property_valuation",
+  "pages": [
+    {
+      "number": 1,
+      "text": "PROPERTY VALUATION REPORT (SYNTHETIC DATA)\nValuer: Fictional Valuers & Associates (empanelled - fictional)\nDate of inspection: 02-12-2026\nProperty address: Unit 16D, Fictional Heights, Bhopal, Madhya Pradesh\nOwner / Purchaser: Ritu Saxena\nProperty type: Residential flat | Carpet area: 790 sq ft\nAge of building: 12 years"
+    },
+    {
+      "number": 2,
+      "text": "VALUATION SUMMARY\nFair market value (as on date of inspection): ₹30,00,000\nAgreement value / cost as per sale agreement: ₹28,00,000\nDistress sale value: ₹22,40,000\nValuer remarks: Clear marketable title assumed; synthetic report for testing."
+    }
+  ]
+}

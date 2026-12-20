@@ -1,0 +1,18 @@
+{
+  "doc_id": "c12_bureau",
+  "doc_type": "bureau_report",
+  "pages": [
+    {
+      "number": 1,
+      "text": "CREDIT INFORMATION REPORT - FICTIONAL CREDIT BUREAU (SYNTHETIC DATA)\nReport Date: 05-12-2026 | Control No: FCB-2026-00012\nName: Pooja Banerjee\nDate of Birth: 09-01-1984\nGender: Female\nPAN: ZZFAK1252Z\nAddress: Kolkata, West Bengal\nCredit Score: 770 (range 300-900)"
+    },
+    {
+      "number": 2,
+      "text": "ACCOUNT DETAILS\nAccount 1: Two-Wheeler Loan | Lender: Pretend Motors Finance Ltd | Status: Active | Sanctioned: ₹1,92,000 | Outstanding: ₹1,13,280 | EMI: ₹4,000\nAccount 2: Consumer Durable Loan | Lender: Sample Consumer Credit Ltd | Status: Closed | Sanctioned: ₹52,000 | Outstanding: ₹0 | EMI: ₹0\nTotal monthly EMI (active accounts): ₹4,000"
+    },
+    {
+      "number": 3,
+      "text": "PAYMENT HISTORY - DAYS PAST DUE (DPD), Dec-25 to Nov-26, oldest first\nAccount 1: 000 000 000 000 000 000 000 000 000 000 000 000\nAccount 2: 000 000 000 000 000 000 000 000 000 000 000 000\nMaximum DPD in last 12 months (all accounts): 0\nEnquiries in last 6 months: 1"
+    }
+  ]
+}

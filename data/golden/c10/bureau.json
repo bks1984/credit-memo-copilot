@@ -1,0 +1,18 @@
+{
+  "doc_id": "c10_bureau",
+  "doc_type": "bureau_report",
+  "pages": [
+    {
+      "number": 1,
+      "text": "CREDIT INFORMATION REPORT - FICTIONAL CREDIT BUREAU (SYNTHETIC DATA)\nReport Date: 05-12-2026 | Control No: FCB-2026-00010\nName: Nisha Bhatt\nDate of Birth: 10-05-1988\nGender: Female\nPAN: ZZFAK1030Z\nAddress: Vadodara, Gujarat\nCredit Score: 715 (range 300-900)"
+    },
+    {
+      "number": 2,
+      "text": "ACCOUNT DETAILS\nAccount 1: Auto Loan | Lender: Fictional Auto Finance Ltd | Status: Active | Sanctioned: ₹4,95,000 | Outstanding: ₹99,000 | EMI: ₹11,000\nTotal monthly EMI (active accounts): ₹11,000"
+    },
+    {
+      "number": 3,
+      "text": "PAYMENT HISTORY - DAYS PAST DUE (DPD), Dec-25 to Nov-26, oldest first\nAccount 1: 000 000 000 000 000 000 000 030 000 000 000 000\nMaximum DPD in last 12 months (all accounts): 30\nEnquiries in last 6 months: 2"
+    }
+  ]
+}

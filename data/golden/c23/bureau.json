@@ -1,0 +1,18 @@
+{
+  "doc_id": "c23_bureau",
+  "doc_type": "bureau_report",
+  "pages": [
+    {
+      "number": 1,
+      "text": "CREDIT INFORMATION REPORT - FICTIONAL CREDIT BUREAU (SYNTHETIC DATA)\nReport Date: 05-12-2026 | Control No: FCB-2026-00023\nName: Sanjay Mehta\nDate of Birth: 24-10-1996\nGender: Male\nPAN: ZZFAK2323Z\nAddress: Ahmedabad, Gujarat\nCredit Score: 750 (range 300-900)"
+    },
+    {
+      "number": 2,
+      "text": "ACCOUNT DETAILS\nAccount 1: Gold Loan | Lender: Dummy Gold Finance Ltd | Status: Active | Sanctioned: ₹2,73,000 | Outstanding: ₹1,58,340 | EMI: ₹7,000\nAccount 2: Consumer Durable Loan | Lender: Sample Consumer Credit Ltd | Status: Closed | Sanctioned: ₹39,000 | Outstanding: ₹0 | EMI: ₹0\nTotal monthly EMI (active accounts): ₹7,000"
+    },
+    {
+      "number": 3,
+      "text": "PAYMENT HISTORY - DAYS PAST DUE (DPD), Dec-25 to Nov-26, oldest first\nAccount 1: 000 000 000 000 000 000 000 000 000 000 000 000\nAccount 2: 000 000 000 000 000 000 000 000 000 000 000 000\nMaximum DPD in last 12 months (all accounts): 0\nEnquiries in last 6 months: 0"
+    }
+  ]
+}

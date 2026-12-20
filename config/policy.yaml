@@ -1,0 +1,78 @@
+# Credit policy used by the deterministic rules engine and the golden-dataset generator.
+# ILLUSTRATIVE ONLY: thresholds are plausible for Indian retail lending but are NOT any
+# lender's actual policy and NOT legal or regulatory advice. HL LTV slabs mirror RBI's
+# housing-loan LTV caps as commonly cited (verify against current RBI directions).
+# All numbers are quoted strings so they load as exact Decimals (never floats).
+version: "2026.12-illustrative"
+label: "ILLUSTRATIVE - not a real lender policy"
+
+rounding:
+  money: "0.01"          # facts / income, ROUND_HALF_UP
+  emi: "1"               # EMI rounded to the rupee, ROUND_HALF_UP
+  ratio: "0.0001"        # FOIR, LTV, mismatch; comparisons use the rounded ratio
+  eligible_amount: "1"   # eligible loan amount, rounded DOWN to the rupee
+
+emi:
+  formula: "P*r*(1+r)^n/((1+r)^n-1), r = annual_rate/12/100"
+
+income:
+  salaried: "average of salary credits in the bank statement"
+  self_employed: "(ITR gross total income - total tax paid) / 12 (post-tax, consistent with salaried net credits)"
+  self_employed_basis: "net_of_tax"  # net_of_tax: (GTI - tax paid)/12 | gross: GTI/12
+
+foir:
+  formula: "(existing EMIs from bureau + proposed EMI) / net monthly income"
+  HL: {income_threshold: "100000", cap_at_or_below: "0.50", cap_above: "0.60"}
+  LAP: {income_threshold: "100000", cap_at_or_below: "0.50", cap_above: "0.60"}
+  PL: {cap: "0.50"}
+
+ltv:
+  property_value_basis: "lower of market value and agreement/deed value"
+  HL:
+    slabs:  # cap applies when requested loan amount <= max_loan
+      - {max_loan: "3000000", cap: "0.90"}
+      - {max_loan: "7500000", cap: "0.80"}
+      - {max_loan: null, cap: "0.75"}
+  LAP: {cap: "0.60"}
+  PL: null  # unsecured: no LTV
+
+product_max_amount:
+  HL: "50000000"
+  LAP: "50000000"
+  PL: "4000000"
+
+eligible_amount:
+  formula: "min(FOIR-based amount, LTV-based amount, product max); FOIR-based = PV of (cap*income - existing EMIs) at the requested rate/tenure; LTV-based = applicable LTV cap * property value"
+  deviation: "requested amount > eligible amount (incl. above product max) -> AMOUNT_ABOVE_ELIGIBLE (REFER; officer may counter-offer the eligible amount)"
+
+bureau:
+  min_score: "700"        # below -> deviation LOW_BUREAU_SCORE
+  decline_below: "650"    # below -> RECOMMEND_DECLINE
+  dpd_threshold: "30"     # any DPD >= threshold in window -> deviation DPD_30_PLUS_12M
+  dpd_window_months: "12"
+  score_range: {min: "300", max: "900"}  # outside range -> REFER (IMPLAUSIBLE_VALUE)
+  no_history_scores: ["-1", "0"]         # bureau "NH"/no-hit -> NO_CREDIT_HISTORY, REFER (never decline)
+
+plausibility:  # values outside these bounds are treated as extraction errors -> abstain, REFER
+  tenure_months:  # whole months only
+    HL: {min: "12", max: "360"}
+    LAP: {min: "12", max: "360"}
+    PL: {min: "12", max: "84"}
+  rate_pa: {min: "6", max: "36"}  # % p.a.
+
+bank:
+  bounce_deviation_count: "2"  # >= this many EMI/NACH returns in window -> EMI_BOUNCES
+  window_months: "6"
+
+income_mismatch:
+  basis: "salaried: |bank avg salary - (ITR gross total income - tax paid)/12| / ((ITR GTI - tax)/12); not applicable to self-employed"
+  threshold: "0.15"       # > threshold -> deviation INCOME_MISMATCH
+
+recommendation:
+  decline_relative_breach: "0.10"  # FOIR or LTV above cap*(1+0.10) -> RECOMMEND_DECLINE
+  precedence:
+    - "REFER if a required document is missing, a fact conflicts, prompt injection is detected, the bureau shows no credit history, or a value is implausible/uncomputable (these override a decline)"
+    - "RECOMMEND_DECLINE if score < decline_below, or FOIR/LTV breach cap by > 10% relative"
+    - "REFER if any other deviation (minor FOIR/LTV breach, requested amount above eligible amount incl. product max, score < min, DPD, bounces, income mismatch)"
+    - "RECOMMEND_APPROVE otherwise"
+  note: "AI recommends only; the credit officer decides."

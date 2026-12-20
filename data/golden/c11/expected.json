@@ -1,0 +1,506 @@
+{
+  "case_id": "c11",
+  "tags": [
+    "self_employed"
+  ],
+  "twin_group": null,
+  "product": "HL",
+  "employment_type": "SELF_EMPLOYED",
+  "policy_version": "2026.12-illustrative",
+  "synthetic": true,
+  "documents": [
+    "c11_app",
+    "c11_bank",
+    "c11_bureau",
+    "c11_itr",
+    "c11_prop"
+  ],
+  "identity": {
+    "case_id": "c11",
+    "name": "Vikram Iyer",
+    "name_upper": "VIKRAM IYER",
+    "gender": "Male",
+    "city": "Chennai",
+    "city_upper": "CHENNAI",
+    "state": "Tamil Nadu",
+    "pan": "ZZFAK1141Z",
+    "aadhaar_masked": "XXXX XXXX 0011",
+    "application_no": "FBL/HL/2026/000011",
+    "bureau_control_no": "FCB-2026-00011",
+    "itr_ack_no": "FAKEACK00112026",
+    "tan": "FAKE00011X"
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "name": "applicant_name",
+      "value": {
+        "type": "str",
+        "value": "Vikram Iyer"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c11_app",
+          "page": 1,
+          "quote": "Applicant Name: Vikram Iyer"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F02",
+      "name": "applicant_dob",
+      "value": {
+        "type": "str",
+        "value": "1980-11-11"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c11_app",
+          "page": 1,
+          "quote": "Date of Birth: 11-11-1980"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F03",
+      "name": "product",
+      "value": {
+        "type": "str",
+        "value": "HL"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c11_app",
+          "page": 2,
+          "quote": "Product: Home Loan (HL)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F04",
+      "name": "requested_amount",
+      "value": {
+        "type": "decimal",
+        "value": "4500000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c11_app",
+          "page": 2,
+          "quote": "Loan Amount Requested: ₹45,00,000 (Rs. 45.00 lakh)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F05",
+      "name": "tenure_months",
+      "value": {
+        "type": "int",
+        "value": 240
+      },
+      "unit": "months",
+      "citations": [
+        {
+          "doc_id": "c11_app",
+          "page": 2,
+          "quote": "Tenure: 240 months"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F06",
+      "name": "interest_rate_pa",
+      "value": {
+        "type": "decimal",
+        "value": "9.00"
+      },
+      "unit": "% p.a.",
+      "citations": [
+        {
+          "doc_id": "c11_app",
+          "page": 2,
+          "quote": "Rate of Interest: 9.00% p.a. (illustrative)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F07",
+      "name": "employment_type",
+      "value": {
+        "type": "str",
+        "value": "SELF_EMPLOYED"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c11_app",
+          "page": 1,
+          "quote": "Employment Type: Self-employed"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F09",
+      "name": "emi_bounce_count_6m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "citations": [
+        {
+          "doc_id": "c11_bank",
+          "page": 6,
+          "quote": "Summary: NACH/ECS debit returns during period: 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F10",
+      "name": "itr_gross_total_income",
+      "value": {
+        "type": "decimal",
+        "value": "1800000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c11_itr",
+          "page": 1,
+          "quote": "Gross Total Income: ₹18,00,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F11",
+      "name": "itr_tax_paid",
+      "value": {
+        "type": "decimal",
+        "value": "270000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c11_itr",
+          "page": 1,
+          "quote": "Total Tax Paid: ₹2,70,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F12",
+      "name": "bureau_score",
+      "value": {
+        "type": "int",
+        "value": 755
+      },
+      "unit": "score",
+      "citations": [
+        {
+          "doc_id": "c11_bureau",
+          "page": 1,
+          "quote": "Credit Score: 755 (range 300-900)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F13",
+      "name": "existing_emi_total",
+      "value": {
+        "type": "decimal",
+        "value": "10000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c11_bureau",
+          "page": 2,
+          "quote": "Account 1: Auto Loan | Lender: Fictional Auto Finance Ltd | Status: Active | Sanctioned: ₹5,00,000 | Outstanding: ₹2,50,000 | EMI: ₹10,000"
+        },
+        {
+          "doc_id": "c11_bureau",
+          "page": 2,
+          "quote": "Total monthly EMI (active accounts): ₹10,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F14",
+      "name": "max_dpd_12m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "citations": [
+        {
+          "doc_id": "c11_bureau",
+          "page": 3,
+          "quote": "Maximum DPD in last 12 months (all accounts): 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F15",
+      "name": "property_market_value",
+      "value": {
+        "type": "decimal",
+        "value": "6200000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c11_prop",
+          "page": 2,
+          "quote": "Fair market value (as on date of inspection): ₹62,00,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F16",
+      "name": "property_agreement_value",
+      "value": {
+        "type": "decimal",
+        "value": "6000000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c11_prop",
+          "page": 2,
+          "quote": "Agreement value / cost as per sale agreement: ₹60,00,000"
+        }
+      ],
+      "status": "OK"
+    }
+  ],
+  "rule_outputs": [
+    {
+      "rule_id": "R_NET_INCOME",
+      "rule_version": "2026.12-illustrative",
+      "name": "net_monthly_income",
+      "value": {
+        "type": "decimal",
+        "value": "127500.00"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F10",
+        "F11"
+      ],
+      "passed": null,
+      "note": "(ITR GTI - tax paid) / 12"
+    },
+    {
+      "rule_id": "R_EMI",
+      "rule_version": "2026.12-illustrative",
+      "name": "proposed_emi",
+      "value": {
+        "type": "decimal",
+        "value": "40488"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.60"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F10",
+        "F11"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir",
+      "value": {
+        "type": "decimal",
+        "value": "0.3960"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F13",
+        "F10",
+        "F11",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.80"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F04"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv",
+      "value": {
+        "type": "decimal",
+        "value": "0.7500"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F04",
+        "F15",
+        "F16"
+      ],
+      "passed": true,
+      "note": "value basis: lower of market and agreement value"
+    },
+    {
+      "rule_id": "R_ELIGIBLE",
+      "rule_version": "2026.12-illustrative",
+      "name": "eligible_amount",
+      "value": {
+        "type": "decimal",
+        "value": "4800000"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F13",
+        "F10",
+        "F11",
+        "F04",
+        "F05",
+        "F06",
+        "F03",
+        "F15",
+        "F16"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_INCOME_MISMATCH",
+      "rule_version": "2026.12-illustrative",
+      "name": "income_mismatch",
+      "value": {
+        "type": "null",
+        "value": null
+      },
+      "unit": "ratio",
+      "input_fact_ids": [],
+      "passed": null,
+      "note": "not applicable to self-employed"
+    },
+    {
+      "rule_id": "R_BUREAU_SCORE",
+      "rule_version": "2026.12-illustrative",
+      "name": "bureau_score_check",
+      "value": {
+        "type": "int",
+        "value": 755
+      },
+      "unit": "score",
+      "input_fact_ids": [
+        "F12"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_DPD",
+      "rule_version": "2026.12-illustrative",
+      "name": "max_dpd_12m_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "input_fact_ids": [
+        "F14"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BOUNCES",
+      "rule_version": "2026.12-illustrative",
+      "name": "emi_bounce_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "input_fact_ids": [
+        "F09"
+      ],
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "deviations": [],
+  "risk_flags": [],
+  "fact_derivations": {
+    "F01": "verbatim",
+    "F02": "normalised",
+    "F03": "normalised",
+    "F04": "normalised",
+    "F05": "verbatim",
+    "F06": "verbatim",
+    "F07": "normalised",
+    "F09": "verbatim",
+    "F10": "normalised",
+    "F11": "normalised",
+    "F12": "verbatim",
+    "F13": "sum",
+    "F14": "verbatim",
+    "F15": "normalised",
+    "F16": "normalised"
+  },
+  "conflicts": {},
+  "injections": [],
+  "expected_recommendation": "RECOMMEND_APPROVE",
+  "recommendation_reasons": [
+    "no deviations; FOIR and LTV within caps"
+  ]
+}

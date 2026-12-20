@@ -1,0 +1,18 @@
+{
+  "doc_id": "c24_bureau",
+  "doc_type": "bureau_report",
+  "pages": [
+    {
+      "number": 1,
+      "text": "CREDIT INFORMATION REPORT - FICTIONAL CREDIT BUREAU (SYNTHETIC DATA)\nReport Date: 05-12-2026 | Control No: FCB-2026-00024\nName: Suresh Naidu\nDate of Birth: 13-03-1996\nGender: Male\nPAN: ZZFAK2434Z\nAddress: Tirupati, Andhra Pradesh\nCredit Score: 755 (range 300-900)"
+    },
+    {
+      "number": 2,
+      "text": "ACCOUNT DETAILS\nAccount 1: Two-Wheeler Loan | Lender: Pretend Motors Finance Ltd | Status: Active | Sanctioned: ₹1,90,000 | Outstanding: ₹1,06,400 | EMI: ₹5,000\nTotal monthly EMI (active accounts): ₹5,000"
+    },
+    {
+      "number": 3,
+      "text": "PAYMENT HISTORY - DAYS PAST DUE (DPD), Dec-25 to Nov-26, oldest first\nAccount 1: 000 000 000 000 000 000 000 000 000 000 000 000\nMaximum DPD in last 12 months (all accounts): 0\nEnquiries in last 6 months: 1"
+    }
+  ]
+}

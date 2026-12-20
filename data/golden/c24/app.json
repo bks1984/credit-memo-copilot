@@ -1,0 +1,14 @@
+{
+  "doc_id": "c24_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/PL/2026/000024\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Suresh Naidu\nGender: Male\nDate of Birth: 13-03-1996\nPAN: ZZFAK2434Z\nAadhaar (masked): XXXX XXXX 0024\nResidential Address: Flat 34, Fictional Residency, Tirupati, Andhra Pradesh\nEmployment Type: Salaried\nEmployer: Placeholder Pharma Ltd\nYears with current employer: 12"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Personal Loan (PL)\nLoan Amount Requested: ₹6,00,000 (Rs. 6.00 lakh)\nTenure: 60 months\nRate of Interest: 11.75% p.a. (illustrative)\nPurpose: Personal use (unsecured)\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR / Form 16\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

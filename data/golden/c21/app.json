@@ -1,0 +1,14 @@
+{
+  "doc_id": "c21_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/LAP/2026/000021\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Priya Nair\nGender: Female\nDate of Birth: 08-06-1985\nPAN: ZZFAK2101Z\nAadhaar (masked): XXXX XXXX 0021\nResidential Address: Flat 38, Fictional Residency, Kochi, Kerala\nEmployment Type: Self-employed\nBusiness Name: Pretend Print House (proprietorship)\nYears in business: 15"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Loan Against Property (LAP)\nLoan Amount Requested: ₹60,00,000 (Rs. 60.00 lakh)\nTenure: 180 months\nRate of Interest: 10.00% p.a. (illustrative)\nPurpose: Business expansion against self-occupied residential property\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR-3 with computation; Property valuation report\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

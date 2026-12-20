@@ -1,0 +1,14 @@
+{
+  "doc_id": "c01_itr",
+  "doc_type": "itr",
+  "pages": [
+    {
+      "number": 1,
+      "text": "INCOME TAX RETURN ACKNOWLEDGEMENT - ITR-1 (SAHAJ) (SYNTHETIC DATA)\nAssessment Year: 2026-27 | Financial Year: 2025-26\nName: Kavita Joshi\nPAN: ZZFAK0111Z\nStatus: Individual | Residential status: Resident\nGross Total Income: ₹13,09,705\nDeductions under Chapter VI-A: ₹0 (new regime)\nTotal Income: ₹13,09,705\nTotal Tax Paid: ₹1,57,165\nAcknowledgement No: FAKEACK00012026 | Filed on: 28-07-2026"
+    },
+    {
+      "number": 2,
+      "text": "FORM 16 PART B - SUMMARY (SYNTHETIC DATA)\nEmployer: Acme Fictional Solutions Pvt Ltd | TAN: FAKE00001X\nGross Salary u/s 17(1): ₹13,84,705\nStandard deduction u/s 16(ia): ₹75,000\nIncome chargeable under the head Salaries: ₹13,09,705\nTax deducted at source (TDS): ₹1,57,165"
+    }
+  ]
+}

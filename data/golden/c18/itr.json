@@ -1,0 +1,14 @@
+{
+  "doc_id": "c18_itr",
+  "doc_type": "itr",
+  "pages": [
+    {
+      "number": 1,
+      "text": "INCOME TAX RETURN ACKNOWLEDGEMENT - ITR-1 (SAHAJ) (SYNTHETIC DATA)\nAssessment Year: 2026-27 | Financial Year: 2025-26\nName: Ayesha Siddiqui\nPAN: ZZFAK1848Z\nStatus: Individual | Residential status: Resident\nGross Total Income: ₹13,52,727\nDeductions under Chapter VI-A: ₹0 (new regime)\nTotal Income: ₹13,52,727\nTotal Tax Paid: ₹1,62,327\nAcknowledgement No: FAKEACK00182026 | Filed on: 28-07-2026"
+    },
+    {
+      "number": 2,
+      "text": "FORM 16 PART B - SUMMARY (SYNTHETIC DATA)\nEmployer: Imaginary Infotech Pvt Ltd | TAN: FAKE00018X\nGross Salary u/s 17(1): ₹14,27,727\nStandard deduction u/s 16(ia): ₹75,000\nIncome chargeable under the head Salaries: ₹13,52,727\nTax deducted at source (TDS): ₹1,62,327"
+    }
+  ]
+}

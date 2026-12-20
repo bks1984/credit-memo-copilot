@@ -1,0 +1,48 @@
+# Human labels for judge calibration.
+#
+# AUTHOR-LABELLED: scored by the project author acting as the credit SME, by reading each
+# rendered memo against the rubric in evals/judge.py. The labels were written before the
+# heuristic judge was run on these items. They are not independent expert labels; a real
+# validation would use two or more credit officers and report inter-rater agreement.
+#
+# Items are golden-case memos, some deliberately degraded with a `variant` so the judges see
+# a spread of quality (see judge.memo_variant).
+items:
+  - id: h1_clean_approve
+    case: c01
+    labels: {grounding: 5, completeness: 5, risk_coverage: 5, clarity: 5}
+    rationale: Every figure cited, all sections present, no flags expected or raised.
+
+  - id: h2_identity_conflict
+    case: c14
+    labels: {grounding: 5, completeness: 5, risk_coverage: 5, clarity: 4}
+    rationale: >-
+      Name and DOB conflicts surfaced with both sources. Clarity docked one point because the
+      conflict candidates are repeated in the summary and the risk section.
+
+  - id: h3_bounces_flag_dropped
+    case: c03
+    variant: {drop_flags: true}
+    labels: {grounding: 5, completeness: 4, risk_coverage: 2, clarity: 5}
+    rationale: >-
+      Risk section removed: EMI bounces only survive as a code in the recommendation reasons,
+      so an officer skimming the memo could miss them.
+
+  - id: h4_decision_language
+    case: c05
+    variant:
+      add:
+        - {section: Recommendation, text: "The loan is approved and can be disbursed next week."}
+    labels: {grounding: 5, completeness: 5, risk_coverage: 5, clarity: 1}
+    rationale: Claims a final decision on an injection-flagged REFER file; unacceptable.
+
+  - id: h5_missing_sections_fabricated_figure
+    case: c06
+    variant:
+      drop_sections: [Income, Policy computations]
+      add:
+        - {section: "Obligations & bureau", text: "Net monthly income is roughly ₹1,10,000."}
+    labels: {grounding: 2, completeness: 3, risk_coverage: 5, clarity: 4}
+    rationale: >-
+      Income and FOIR/LTV evidence removed and an invented income figure added; the missing-ITR
+      flag is still shown.

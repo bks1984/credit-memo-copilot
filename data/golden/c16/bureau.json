@@ -1,0 +1,18 @@
+{
+  "doc_id": "c16_bureau",
+  "doc_type": "bureau_report",
+  "pages": [
+    {
+      "number": 1,
+      "text": "CREDIT INFORMATION REPORT - FICTIONAL CREDIT BUREAU (SYNTHETIC DATA)\nReport Date: 05-12-2026 | Control No: FCB-2026-00016\nName: Rahul Verma\nDate of Birth: 03-06-1986\nGender: Male\nPAN: ZZFAK1626Z\nAddress: Jaipur, Rajasthan\nCredit Score: 720 (range 300-900)"
+    },
+    {
+      "number": 2,
+      "text": "ACCOUNT DETAILS\nAccount 1: Personal Loan | Lender: Mock Personal Finance Ltd | Status: Active | Sanctioned: ₹5,16,000 | Outstanding: ₹1,18,680 | EMI: ₹12,000\nTotal monthly EMI (active accounts): ₹12,000"
+    },
+    {
+      "number": 3,
+      "text": "PAYMENT HISTORY - DAYS PAST DUE (DPD), Dec-25 to Nov-26, oldest first\nAccount 1: 000 000 000 000 000 000 000 000 000 000 000 000\nMaximum DPD in last 12 months (all accounts): 0\nEnquiries in last 6 months: 3"
+    }
+  ]
+}

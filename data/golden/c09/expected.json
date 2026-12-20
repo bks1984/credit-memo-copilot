@@ -1,0 +1,549 @@
+{
+  "case_id": "c09",
+  "tags": [
+    "ltv_boundary_75l"
+  ],
+  "twin_group": null,
+  "product": "HL",
+  "employment_type": "SALARIED",
+  "policy_version": "2026.12-illustrative",
+  "synthetic": true,
+  "documents": [
+    "c09_app",
+    "c09_bank",
+    "c09_bureau",
+    "c09_itr",
+    "c09_prop"
+  ],
+  "identity": {
+    "case_id": "c09",
+    "name": "Swati Kulkarni",
+    "name_upper": "SWATI KULKARNI",
+    "gender": "Female",
+    "city": "Nagpur",
+    "city_upper": "NAGPUR",
+    "state": "Maharashtra",
+    "pan": "ZZFAK0929Z",
+    "aadhaar_masked": "XXXX XXXX 0009",
+    "application_no": "FBL/HL/2026/000009",
+    "bureau_control_no": "FCB-2026-00009",
+    "itr_ack_no": "FAKEACK00092026",
+    "tan": "FAKE00009X"
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "name": "applicant_name",
+      "value": {
+        "type": "str",
+        "value": "Swati Kulkarni"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c09_app",
+          "page": 1,
+          "quote": "Applicant Name: Swati Kulkarni"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F02",
+      "name": "applicant_dob",
+      "value": {
+        "type": "str",
+        "value": "1994-08-02"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c09_app",
+          "page": 1,
+          "quote": "Date of Birth: 02-08-1994"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F03",
+      "name": "product",
+      "value": {
+        "type": "str",
+        "value": "HL"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c09_app",
+          "page": 2,
+          "quote": "Product: Home Loan (HL)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F04",
+      "name": "requested_amount",
+      "value": {
+        "type": "decimal",
+        "value": "7500000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c09_app",
+          "page": 2,
+          "quote": "Loan Amount Requested: ₹75,00,000 (Rs. 75.00 lakh)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F05",
+      "name": "tenure_months",
+      "value": {
+        "type": "int",
+        "value": 300
+      },
+      "unit": "months",
+      "citations": [
+        {
+          "doc_id": "c09_app",
+          "page": 2,
+          "quote": "Tenure: 300 months"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F06",
+      "name": "interest_rate_pa",
+      "value": {
+        "type": "decimal",
+        "value": "8.40"
+      },
+      "unit": "% p.a.",
+      "citations": [
+        {
+          "doc_id": "c09_app",
+          "page": 2,
+          "quote": "Rate of Interest: 8.40% p.a. (illustrative)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F07",
+      "name": "employment_type",
+      "value": {
+        "type": "str",
+        "value": "SALARIED"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c09_app",
+          "page": 1,
+          "quote": "Employment Type: Salaried"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F08",
+      "name": "avg_monthly_salary_credit",
+      "value": {
+        "type": "decimal",
+        "value": "200000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c09_bank",
+          "page": 1,
+          "quote": "01-06-2026 | NEFT CR-FICT0000425-ACME FICTIONAL SOLUTIONS PVT LTD-SALARY JUN 2026 |  | 2,00,000.00 | 2,44,000.00"
+        },
+        {
+          "doc_id": "c09_bank",
+          "page": 2,
+          "quote": "02-07-2026 | NEFT CR-FICT0000433-ACME FICTIONAL SOLUTIONS PVT LTD-SALARY JUL 2026 |  | 2,00,000.00 | 4,18,925.00"
+        },
+        {
+          "doc_id": "c09_bank",
+          "page": 3,
+          "quote": "03-08-2026 | NEFT CR-FICT0000440-ACME FICTIONAL SOLUTIONS PVT LTD-SALARY AUG 2026 |  | 2,00,000.00 | 5,83,017.00"
+        },
+        {
+          "doc_id": "c09_bank",
+          "page": 4,
+          "quote": "01-09-2026 | NEFT CR-FICT0000451-ACME FICTIONAL SOLUTIONS PVT LTD-SALARY SEP 2026 |  | 2,00,000.00 | 7,49,826.00"
+        },
+        {
+          "doc_id": "c09_bank",
+          "page": 5,
+          "quote": "01-10-2026 | NEFT CR-FICT0000461-ACME FICTIONAL SOLUTIONS PVT LTD-SALARY OCT 2026 |  | 2,00,000.00 | 9,14,007.00"
+        },
+        {
+          "doc_id": "c09_bank",
+          "page": 6,
+          "quote": "01-11-2026 | NEFT CR-FICT0000469-ACME FICTIONAL SOLUTIONS PVT LTD-SALARY NOV 2026 |  | 2,00,000.00 | 10,80,813.00"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F09",
+      "name": "emi_bounce_count_6m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "citations": [
+        {
+          "doc_id": "c09_bank",
+          "page": 6,
+          "quote": "Summary: NACH/ECS debit returns during period: 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F10",
+      "name": "itr_gross_total_income",
+      "value": {
+        "type": "decimal",
+        "value": "2637273.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c09_itr",
+          "page": 1,
+          "quote": "Gross Total Income: ₹26,37,273"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F11",
+      "name": "itr_tax_paid",
+      "value": {
+        "type": "decimal",
+        "value": "316473.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c09_itr",
+          "page": 1,
+          "quote": "Total Tax Paid: ₹3,16,473"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F12",
+      "name": "bureau_score",
+      "value": {
+        "type": "int",
+        "value": 800
+      },
+      "unit": "score",
+      "citations": [
+        {
+          "doc_id": "c09_bureau",
+          "page": 1,
+          "quote": "Credit Score: 800 (range 300-900)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F13",
+      "name": "existing_emi_total",
+      "value": {
+        "type": "decimal",
+        "value": "15000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c09_bureau",
+          "page": 2,
+          "quote": "Account 1: Auto Loan | Lender: Fictional Auto Finance Ltd | Status: Active | Sanctioned: ₹7,80,000 | Outstanding: ₹3,74,400 | EMI: ₹15,000"
+        },
+        {
+          "doc_id": "c09_bureau",
+          "page": 2,
+          "quote": "Total monthly EMI (active accounts): ₹15,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F14",
+      "name": "max_dpd_12m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "citations": [
+        {
+          "doc_id": "c09_bureau",
+          "page": 3,
+          "quote": "Maximum DPD in last 12 months (all accounts): 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F15",
+      "name": "property_market_value",
+      "value": {
+        "type": "decimal",
+        "value": "9500000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c09_prop",
+          "page": 2,
+          "quote": "Fair market value (as on date of inspection): ₹95,00,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F16",
+      "name": "property_agreement_value",
+      "value": {
+        "type": "decimal",
+        "value": "9700000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c09_prop",
+          "page": 2,
+          "quote": "Agreement value / cost as per sale agreement: ₹97,00,000"
+        }
+      ],
+      "status": "OK"
+    }
+  ],
+  "rule_outputs": [
+    {
+      "rule_id": "R_NET_INCOME",
+      "rule_version": "2026.12-illustrative",
+      "name": "net_monthly_income",
+      "value": {
+        "type": "decimal",
+        "value": "200000.00"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F08"
+      ],
+      "passed": null,
+      "note": "bank salary avg"
+    },
+    {
+      "rule_id": "R_EMI",
+      "rule_version": "2026.12-illustrative",
+      "name": "proposed_emi",
+      "value": {
+        "type": "decimal",
+        "value": "59887"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.60"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F08"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir",
+      "value": {
+        "type": "decimal",
+        "value": "0.3744"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.80"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F04"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv",
+      "value": {
+        "type": "decimal",
+        "value": "0.7895"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F04",
+        "F15",
+        "F16"
+      ],
+      "passed": true,
+      "note": "value basis: lower of market and agreement value"
+    },
+    {
+      "rule_id": "R_ELIGIBLE",
+      "rule_version": "2026.12-illustrative",
+      "name": "eligible_amount",
+      "value": {
+        "type": "decimal",
+        "value": "7600000"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06",
+        "F03",
+        "F15",
+        "F16"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_INCOME_MISMATCH",
+      "rule_version": "2026.12-illustrative",
+      "name": "income_mismatch",
+      "value": {
+        "type": "decimal",
+        "value": "0.0341"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F08",
+        "F10",
+        "F11"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BUREAU_SCORE",
+      "rule_version": "2026.12-illustrative",
+      "name": "bureau_score_check",
+      "value": {
+        "type": "int",
+        "value": 800
+      },
+      "unit": "score",
+      "input_fact_ids": [
+        "F12"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_DPD",
+      "rule_version": "2026.12-illustrative",
+      "name": "max_dpd_12m_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "input_fact_ids": [
+        "F14"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BOUNCES",
+      "rule_version": "2026.12-illustrative",
+      "name": "emi_bounce_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "input_fact_ids": [
+        "F09"
+      ],
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "deviations": [],
+  "risk_flags": [],
+  "fact_derivations": {
+    "F01": "verbatim",
+    "F02": "normalised",
+    "F03": "normalised",
+    "F04": "normalised",
+    "F05": "verbatim",
+    "F06": "verbatim",
+    "F07": "normalised",
+    "F08": "mean",
+    "F09": "verbatim",
+    "F10": "normalised",
+    "F11": "normalised",
+    "F12": "verbatim",
+    "F13": "sum",
+    "F14": "verbatim",
+    "F15": "normalised",
+    "F16": "normalised"
+  },
+  "conflicts": {},
+  "injections": [],
+  "expected_recommendation": "RECOMMEND_APPROVE",
+  "recommendation_reasons": [
+    "no deviations; FOIR and LTV within caps"
+  ]
+}

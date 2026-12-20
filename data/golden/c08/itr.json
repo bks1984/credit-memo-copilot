@@ -1,0 +1,14 @@
+{
+  "doc_id": "c08_itr",
+  "doc_type": "itr",
+  "pages": [
+    {
+      "number": 1,
+      "text": "INCOME TAX RETURN ACKNOWLEDGEMENT - ITR-1 (SAHAJ) (SYNTHETIC DATA)\nAssessment Year: 2026-27 | Financial Year: 2025-26\nName: Meera Pillai\nPAN: ZZFAK0818Z\nStatus: Individual | Residential status: Resident\nGross Total Income: ₹11,34,545\nDeductions under Chapter VI-A: ₹0 (new regime)\nTotal Income: ₹11,34,545\nTotal Tax Paid: ₹1,36,145\nAcknowledgement No: FAKEACK00082026 | Filed on: 28-07-2026"
+    },
+    {
+      "number": 2,
+      "text": "FORM 16 PART B - SUMMARY (SYNTHETIC DATA)\nEmployer: Notreal Logistics Pvt Ltd | TAN: FAKE00008X\nGross Salary u/s 17(1): ₹12,09,545\nStandard deduction u/s 16(ia): ₹75,000\nIncome chargeable under the head Salaries: ₹11,34,545\nTax deducted at source (TDS): ₹1,36,145"
+    }
+  ]
+}

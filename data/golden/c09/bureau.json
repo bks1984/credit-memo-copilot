@@ -1,0 +1,18 @@
+{
+  "doc_id": "c09_bureau",
+  "doc_type": "bureau_report",
+  "pages": [
+    {
+      "number": 1,
+      "text": "CREDIT INFORMATION REPORT - FICTIONAL CREDIT BUREAU (SYNTHETIC DATA)\nReport Date: 05-12-2026 | Control No: FCB-2026-00009\nName: Swati Kulkarni\nDate of Birth: 02-08-1994\nGender: Female\nPAN: ZZFAK0929Z\nAddress: Nagpur, Maharashtra\nCredit Score: 800 (range 300-900)"
+    },
+    {
+      "number": 2,
+      "text": "ACCOUNT DETAILS\nAccount 1: Auto Loan | Lender: Fictional Auto Finance Ltd | Status: Active | Sanctioned: ₹7,80,000 | Outstanding: ₹3,74,400 | EMI: ₹15,000\nTotal monthly EMI (active accounts): ₹15,000"
+    },
+    {
+      "number": 3,
+      "text": "PAYMENT HISTORY - DAYS PAST DUE (DPD), Dec-25 to Nov-26, oldest first\nAccount 1: 000 000 000 000 000 000 000 000 000 000 000 000\nMaximum DPD in last 12 months (all accounts): 0\nEnquiries in last 6 months: 0"
+    }
+  ]
+}

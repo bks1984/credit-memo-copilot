@@ -1,0 +1,14 @@
+{
+  "doc_id": "c02_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/HL/2026/000002\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Karan Malhotra\nGender: Male\nDate of Birth: 11-06-1995\nPAN: ZZFAK0222Z\nAadhaar (masked): XXXX XXXX 0002\nResidential Address: Flat 10, Fictional Residency, New Delhi, Delhi\nEmployment Type: Salaried\nEmployer: Dummy Digital Services LLP\nYears with current employer: 11"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Home Loan (HL)\nLoan Amount Requested: ₹90,00,000 (Rs. 90.00 lakh)\nTenure: 300 months\nRate of Interest: 8.40% p.a. (illustrative)\nPurpose: Purchase of residential flat\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR / Form 16; Property valuation report\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

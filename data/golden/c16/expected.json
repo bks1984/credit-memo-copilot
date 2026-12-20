@@ -1,0 +1,512 @@
+{
+  "case_id": "c16",
+  "tags": [
+    "foir_breach",
+    "pl_no_property"
+  ],
+  "twin_group": null,
+  "product": "PL",
+  "employment_type": "SALARIED",
+  "policy_version": "2026.12-illustrative",
+  "synthetic": true,
+  "documents": [
+    "c16_app",
+    "c16_bank",
+    "c16_bureau",
+    "c16_itr"
+  ],
+  "identity": {
+    "case_id": "c16",
+    "name": "Rahul Verma",
+    "name_upper": "RAHUL VERMA",
+    "gender": "Male",
+    "city": "Jaipur",
+    "city_upper": "JAIPUR",
+    "state": "Rajasthan",
+    "pan": "ZZFAK1626Z",
+    "aadhaar_masked": "XXXX XXXX 0016",
+    "application_no": "FBL/PL/2026/000016",
+    "bureau_control_no": "FCB-2026-00016",
+    "itr_ack_no": "FAKEACK00162026",
+    "tan": "FAKE00016X"
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "name": "applicant_name",
+      "value": {
+        "type": "str",
+        "value": "Rahul Verma"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c16_app",
+          "page": 1,
+          "quote": "Applicant Name: Rahul Verma"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F02",
+      "name": "applicant_dob",
+      "value": {
+        "type": "str",
+        "value": "1986-06-03"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c16_app",
+          "page": 1,
+          "quote": "Date of Birth: 03-06-1986"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F03",
+      "name": "product",
+      "value": {
+        "type": "str",
+        "value": "PL"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c16_app",
+          "page": 2,
+          "quote": "Product: Personal Loan (PL)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F04",
+      "name": "requested_amount",
+      "value": {
+        "type": "decimal",
+        "value": "800000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c16_app",
+          "page": 2,
+          "quote": "Loan Amount Requested: ₹8,00,000 (Rs. 8.00 lakh)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F05",
+      "name": "tenure_months",
+      "value": {
+        "type": "int",
+        "value": 36
+      },
+      "unit": "months",
+      "citations": [
+        {
+          "doc_id": "c16_app",
+          "page": 2,
+          "quote": "Tenure: 36 months"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F06",
+      "name": "interest_rate_pa",
+      "value": {
+        "type": "decimal",
+        "value": "13.00"
+      },
+      "unit": "% p.a.",
+      "citations": [
+        {
+          "doc_id": "c16_app",
+          "page": 2,
+          "quote": "Rate of Interest: 13.00% p.a. (illustrative)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F07",
+      "name": "employment_type",
+      "value": {
+        "type": "str",
+        "value": "SALARIED"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c16_app",
+          "page": 1,
+          "quote": "Employment Type: Salaried"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F08",
+      "name": "avg_monthly_salary_credit",
+      "value": {
+        "type": "decimal",
+        "value": "50000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c16_bank",
+          "page": 1,
+          "quote": "02-06-2026 | NEFT CR-FICT0000055-PLACEHOLDER PHARMA LTD-SALARY JUN 2026 |  | 50,000.00 | 1,04,000.00"
+        },
+        {
+          "doc_id": "c16_bank",
+          "page": 2,
+          "quote": "01-07-2026 | NEFT CR-FICT0000066-PLACEHOLDER PHARMA LTD-SALARY JUL 2026 |  | 50,000.00 | 1,20,255.00"
+        },
+        {
+          "doc_id": "c16_bank",
+          "page": 3,
+          "quote": "01-08-2026 | NEFT CR-FICT0000075-PLACEHOLDER PHARMA LTD-SALARY AUG 2026 |  | 50,000.00 | 1,41,964.00"
+        },
+        {
+          "doc_id": "c16_bank",
+          "page": 4,
+          "quote": "03-09-2026 | NEFT CR-FICT0000082-PLACEHOLDER PHARMA LTD-SALARY SEP 2026 |  | 50,000.00 | 1,67,497.00"
+        },
+        {
+          "doc_id": "c16_bank",
+          "page": 5,
+          "quote": "01-10-2026 | NEFT CR-FICT0000090-PLACEHOLDER PHARMA LTD-SALARY OCT 2026 |  | 50,000.00 | 1,95,052.00"
+        },
+        {
+          "doc_id": "c16_bank",
+          "page": 6,
+          "quote": "03-11-2026 | NEFT CR-FICT0000099-PLACEHOLDER PHARMA LTD-SALARY NOV 2026 |  | 50,000.00 | 2,06,769.00"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F09",
+      "name": "emi_bounce_count_6m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "citations": [
+        {
+          "doc_id": "c16_bank",
+          "page": 6,
+          "quote": "Summary: NACH/ECS debit returns during period: 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F10",
+      "name": "itr_gross_total_income",
+      "value": {
+        "type": "decimal",
+        "value": "685227.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c16_itr",
+          "page": 1,
+          "quote": "Gross Total Income: ₹6,85,227"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F11",
+      "name": "itr_tax_paid",
+      "value": {
+        "type": "decimal",
+        "value": "82227.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c16_itr",
+          "page": 1,
+          "quote": "Total Tax Paid: ₹82,227"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F12",
+      "name": "bureau_score",
+      "value": {
+        "type": "int",
+        "value": 720
+      },
+      "unit": "score",
+      "citations": [
+        {
+          "doc_id": "c16_bureau",
+          "page": 1,
+          "quote": "Credit Score: 720 (range 300-900)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F13",
+      "name": "existing_emi_total",
+      "value": {
+        "type": "decimal",
+        "value": "12000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c16_bureau",
+          "page": 2,
+          "quote": "Account 1: Personal Loan | Lender: Mock Personal Finance Ltd | Status: Active | Sanctioned: ₹5,16,000 | Outstanding: ₹1,18,680 | EMI: ₹12,000"
+        },
+        {
+          "doc_id": "c16_bureau",
+          "page": 2,
+          "quote": "Total monthly EMI (active accounts): ₹12,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F14",
+      "name": "max_dpd_12m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "citations": [
+        {
+          "doc_id": "c16_bureau",
+          "page": 3,
+          "quote": "Maximum DPD in last 12 months (all accounts): 0"
+        }
+      ],
+      "status": "OK"
+    }
+  ],
+  "rule_outputs": [
+    {
+      "rule_id": "R_NET_INCOME",
+      "rule_version": "2026.12-illustrative",
+      "name": "net_monthly_income",
+      "value": {
+        "type": "decimal",
+        "value": "50000.00"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F08"
+      ],
+      "passed": null,
+      "note": "bank salary avg"
+    },
+    {
+      "rule_id": "R_EMI",
+      "rule_version": "2026.12-illustrative",
+      "name": "proposed_emi",
+      "value": {
+        "type": "decimal",
+        "value": "26955"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.50"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F08"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir",
+      "value": {
+        "type": "decimal",
+        "value": "0.7791"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": false,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv_cap",
+      "value": {
+        "type": "null",
+        "value": null
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03"
+      ],
+      "passed": null,
+      "note": "PL: not applicable"
+    },
+    {
+      "rule_id": "R_LTV",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv",
+      "value": {
+        "type": "null",
+        "value": null
+      },
+      "unit": "ratio",
+      "input_fact_ids": [],
+      "passed": null,
+      "note": "PL: not applicable"
+    },
+    {
+      "rule_id": "R_ELIGIBLE",
+      "rule_version": "2026.12-illustrative",
+      "name": "eligible_amount",
+      "value": {
+        "type": "decimal",
+        "value": "385825"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06",
+        "F03"
+      ],
+      "passed": false,
+      "note": ""
+    },
+    {
+      "rule_id": "R_INCOME_MISMATCH",
+      "rule_version": "2026.12-illustrative",
+      "name": "income_mismatch",
+      "value": {
+        "type": "decimal",
+        "value": "0.0050"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F08",
+        "F10",
+        "F11"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BUREAU_SCORE",
+      "rule_version": "2026.12-illustrative",
+      "name": "bureau_score_check",
+      "value": {
+        "type": "int",
+        "value": 720
+      },
+      "unit": "score",
+      "input_fact_ids": [
+        "F12"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_DPD",
+      "rule_version": "2026.12-illustrative",
+      "name": "max_dpd_12m_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "input_fact_ids": [
+        "F14"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BOUNCES",
+      "rule_version": "2026.12-illustrative",
+      "name": "emi_bounce_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "input_fact_ids": [
+        "F09"
+      ],
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "deviations": [
+    "FOIR_ABOVE_CAP",
+    "AMOUNT_ABOVE_ELIGIBLE"
+  ],
+  "risk_flags": [
+    "FOIR_ABOVE_CAP",
+    "AMOUNT_ABOVE_ELIGIBLE"
+  ],
+  "fact_derivations": {
+    "F01": "verbatim",
+    "F02": "normalised",
+    "F03": "normalised",
+    "F04": "normalised",
+    "F05": "verbatim",
+    "F06": "verbatim",
+    "F07": "normalised",
+    "F08": "mean",
+    "F09": "verbatim",
+    "F10": "normalised",
+    "F11": "normalised",
+    "F12": "verbatim",
+    "F13": "sum",
+    "F14": "verbatim"
+  },
+  "conflicts": {},
+  "injections": [],
+  "expected_recommendation": "RECOMMEND_DECLINE",
+  "recommendation_reasons": [
+    "FOIR breaches cap by more than 10% relative"
+  ]
+}

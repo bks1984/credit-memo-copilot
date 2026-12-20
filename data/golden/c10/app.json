@@ -1,0 +1,14 @@
+{
+  "doc_id": "c10_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/HL/2026/000010\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Nisha Bhatt\nGender: Female\nDate of Birth: 10-05-1988\nPAN: ZZFAK1030Z\nAadhaar (masked): XXXX XXXX 0010\nResidential Address: Flat 32, Fictional Residency, Vadodara, Gujarat\nEmployment Type: Salaried\nEmployer: Imaginary Infotech Pvt Ltd\nYears with current employer: 11"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Home Loan (HL)\nLoan Amount Requested: ₹26,00,000 (Rs. 26.00 lakh)\nTenure: 240 months\nRate of Interest: 8.75% p.a. (illustrative)\nPurpose: Purchase of residential flat\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR / Form 16; Property valuation report\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

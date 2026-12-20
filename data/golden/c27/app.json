@@ -1,0 +1,14 @@
+{
+  "doc_id": "c27_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/PL/2026/000027\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Tanvi Deshmukh\nGender: Female\nDate of Birth: 01-11-1988\nPAN: ZZFAK2767Z\nAadhaar (masked): XXXX XXXX 0027\nResidential Address: Flat 3, Fictional Residency, Aurangabad, Maharashtra\nEmployment Type: Salaried\nEmployer: Sample Steel Works Ltd\nYears with current employer: 4"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Personal Loan (PL)\nLoan Amount Requested: ₹45,00,000 (Rs. 45.00 lakh)\nTenure: 84 months\nRate of Interest: 10.50% p.a. (illustrative)\nPurpose: Personal use (unsecured)\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR / Form 16\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "doc_id": "c11_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/HL/2026/000011\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Vikram Iyer\nGender: Male\nDate of Birth: 11-11-1980\nPAN: ZZFAK1141Z\nAadhaar (masked): XXXX XXXX 0011\nResidential Address: Flat 37, Fictional Residency, Chennai, Tamil Nadu\nEmployment Type: Self-employed\nBusiness Name: Mock Auto Spares (proprietorship)\nYears in business: 11"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Home Loan (HL)\nLoan Amount Requested: ₹45,00,000 (Rs. 45.00 lakh)\nTenure: 240 months\nRate of Interest: 9.00% p.a. (illustrative)\nPurpose: Purchase of residential flat\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR-3 with computation; Property valuation report\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

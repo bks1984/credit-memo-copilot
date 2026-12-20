@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "credit-memo-copilot"
+version = "0.1.0"
+description = "Underwriter copilot that drafts cited credit memos; deterministic rules compute FOIR/LTV, the credit officer decides."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Biplob Sinha" }]
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6.0"]
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+app = ["streamlit>=1.40,<2"]
+dev = ["pytest>=8", "ruff>=0.5", "hypothesis>=6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cmc"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".venv", "site"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

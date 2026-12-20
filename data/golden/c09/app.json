@@ -1,0 +1,14 @@
+{
+  "doc_id": "c09_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/HL/2026/000009\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Swati Kulkarni\nGender: Female\nDate of Birth: 02-08-1994\nPAN: ZZFAK0929Z\nAadhaar (masked): XXXX XXXX 0009\nResidential Address: Flat 15, Fictional Residency, Nagpur, Maharashtra\nEmployment Type: Salaried\nEmployer: Acme Fictional Solutions Pvt Ltd\nYears with current employer: 8"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Home Loan (HL)\nLoan Amount Requested: ₹75,00,000 (Rs. 75.00 lakh)\nTenure: 300 months\nRate of Interest: 8.40% p.a. (illustrative)\nPurpose: Purchase of residential flat\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR / Form 16; Property valuation report\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

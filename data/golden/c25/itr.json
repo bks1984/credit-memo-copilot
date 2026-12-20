@@ -1,0 +1,14 @@
+{
+  "doc_id": "c25_itr",
+  "doc_type": "itr",
+  "pages": [
+    {
+      "number": 1,
+      "text": "INCOME TAX RETURN ACKNOWLEDGEMENT - ITR-1 (SAHAJ) (SYNTHETIC DATA)\nAssessment Year: 2026-27 | Financial Year: 2025-26\nName: Arjun Reddy\nPAN: ZZFAK2545Z\nStatus: Individual | Residential status: Resident\nGross Total Income: ₹19,26,273\nDeductions under Chapter VI-A: ₹0 (new regime)\nTotal Income: ₹19,26,273\nTotal Tax Paid: ₹2,31,153\nAcknowledgement No: FAKEACK00252026 | Filed on: 28-07-2026"
+    },
+    {
+      "number": 2,
+      "text": "FORM 16 PART B - SUMMARY (SYNTHETIC DATA)\nEmployer: Sample Steel Works Ltd | TAN: FAKE00025X\nGross Salary u/s 17(1): ₹20,01,273\nStandard deduction u/s 16(ia): ₹75,000\nIncome chargeable under the head Salaries: ₹19,26,273\nTax deducted at source (TDS): ₹2,31,153"
+    }
+  ]
+}

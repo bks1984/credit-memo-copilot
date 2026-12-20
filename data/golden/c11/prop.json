@@ -1,0 +1,14 @@
+{
+  "doc_id": "c11_prop",
+  "doc_type": "property_valuation",
+  "pages": [
+    {
+      "number": 1,
+      "text": "PROPERTY VALUATION REPORT (SYNTHETIC DATA)\nValuer: Fictional Valuers & Associates (empanelled - fictional)\nDate of inspection: 02-12-2026\nProperty address: Unit 11A, Fictional Heights, Chennai, Tamil Nadu\nOwner / Purchaser: Vikram Iyer\nProperty type: Residential flat | Carpet area: 1330 sq ft\nAge of building: 4 years"
+    },
+    {
+      "number": 2,
+      "text": "VALUATION SUMMARY\nFair market value (as on date of inspection): ₹62,00,000\nAgreement value / cost as per sale agreement: ₹60,00,000\nDistress sale value: ₹48,00,000\nValuer remarks: Clear marketable title assumed; synthetic report for testing."
+    }
+  ]
+}

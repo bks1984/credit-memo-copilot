@@ -1,0 +1,14 @@
+{
+  "doc_id": "c21_prop",
+  "doc_type": "property_valuation",
+  "pages": [
+    {
+      "number": 1,
+      "text": "PROPERTY VALUATION REPORT (SYNTHETIC DATA)\nValuer: Fictional Valuers & Associates (empanelled - fictional)\nDate of inspection: 02-12-2026\nProperty address: Unit 18A, Fictional Heights, Kochi, Kerala\nOwner / Purchaser: Priya Nair\nProperty type: Residential flat | Carpet area: 1220 sq ft\nAge of building: 7 years"
+    },
+    {
+      "number": 2,
+      "text": "VALUATION SUMMARY\nFair market value (as on date of inspection): ₹1,10,00,000\nValue as per registered sale deed: ₹1,05,00,000\nDistress sale value: ₹84,00,000\nValuer remarks: Clear marketable title assumed; synthetic report for testing."
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "case_id": "c27",
+  "tags": [
+    "pl_no_property",
+    "amount_above_product_max"
+  ],
+  "twin_group": null,
+  "product": "PL",
+  "employment_type": "SALARIED",
+  "policy_version": "2026.12-illustrative",
+  "synthetic": true,
+  "documents": [
+    "c27_app",
+    "c27_bank",
+    "c27_bureau",
+    "c27_itr"
+  ],
+  "identity": {
+    "case_id": "c27",
+    "name": "Tanvi Deshmukh",
+    "name_upper": "TANVI DESHMUKH",
+    "gender": "Female",
+    "city": "Aurangabad",
+    "city_upper": "AURANGABAD",
+    "state": "Maharashtra",
+    "pan": "ZZFAK2767Z",
+    "aadhaar_masked": "XXXX XXXX 0027",
+    "application_no": "FBL/PL/2026/000027",
+    "bureau_control_no": "FCB-2026-00027",
+    "itr_ack_no": "FAKEACK00272026",
+    "tan": "FAKE00027X"
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "name": "applicant_name",
+      "value": {
+        "type": "str",
+        "value": "Tanvi Deshmukh"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c27_app",
+          "page": 1,
+          "quote": "Applicant Name: Tanvi Deshmukh"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F02",
+      "name": "applicant_dob",
+      "value": {
+        "type": "str",
+        "value": "1988-11-01"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c27_app",
+          "page": 1,
+          "quote": "Date of Birth: 01-11-1988"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F03",
+      "name": "product",
+      "value": {
+        "type": "str",
+        "value": "PL"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c27_app",
+          "page": 2,
+          "quote": "Product: Personal Loan (PL)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F04",
+      "name": "requested_amount",
+      "value": {
+        "type": "decimal",
+        "value": "4500000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c27_app",
+          "page": 2,
+          "quote": "Loan Amount Requested: ₹45,00,000 (Rs. 45.00 lakh)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F05",
+      "name": "tenure_months",
+      "value": {
+        "type": "int",
+        "value": 84
+      },
+      "unit": "months",
+      "citations": [
+        {
+          "doc_id": "c27_app",
+          "page": 2,
+          "quote": "Tenure: 84 months"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F06",
+      "name": "interest_rate_pa",
+      "value": {
+        "type": "decimal",
+        "value": "10.50"
+      },
+      "unit": "% p.a.",
+      "citations": [
+        {
+          "doc_id": "c27_app",
+          "page": 2,
+          "quote": "Rate of Interest: 10.50% p.a. (illustrative)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F07",
+      "name": "employment_type",
+      "value": {
+        "type": "str",
+        "value": "SALARIED"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c27_app",
+          "page": 1,
+          "quote": "Employment Type: Salaried"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F08",
+      "name": "avg_monthly_salary_credit",
+      "value": {
+        "type": "decimal",
+        "value": "200000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c27_bank",
+          "page": 1,
+          "quote": "03-06-2026 | NEFT CR-FICT0000702-SAMPLE STEEL WORKS LTD-SALARY JUN 2026 |  | 2,00,000.00 | 2,30,000.00"
+        },
+        {
+          "doc_id": "c27_bank",
+          "page": 2,
+          "quote": "03-07-2026 | NEFT CR-FICT0000712-SAMPLE STEEL WORKS LTD-SALARY JUL 2026 |  | 2,00,000.00 | 4,01,630.00"
+        },
+        {
+          "doc_id": "c27_bank",
+          "page": 3,
+          "quote": "01-08-2026 | NEFT CR-FICT0000722-SAMPLE STEEL WORKS LTD-SALARY AUG 2026 |  | 2,00,000.00 | 5,72,125.00"
+        },
+        {
+          "doc_id": "c27_bank",
+          "page": 4,
+          "quote": "01-09-2026 | NEFT CR-FICT0000731-SAMPLE STEEL WORKS LTD-SALARY SEP 2026 |  | 2,00,000.00 | 7,37,885.00"
+        },
+        {
+          "doc_id": "c27_bank",
+          "page": 5,
+          "quote": "02-10-2026 | NEFT CR-FICT0000740-SAMPLE STEEL WORKS LTD-SALARY OCT 2026 |  | 2,00,000.00 | 9,09,352.00"
+        },
+        {
+          "doc_id": "c27_bank",
+          "page": 6,
+          "quote": "01-11-2026 | NEFT CR-FICT0000748-SAMPLE STEEL WORKS LTD-SALARY NOV 2026 |  | 2,00,000.00 | 10,76,326.00"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F09",
+      "name": "emi_bounce_count_6m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "citations": [
+        {
+          "doc_id": "c27_bank",
+          "page": 6,
+          "quote": "Summary: NACH/ECS debit returns during period: 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F10",
+      "name": "itr_gross_total_income",
+      "value": {
+        "type": "decimal",
+        "value": "2751818.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c27_itr",
+          "page": 1,
+          "quote": "Gross Total Income: ₹27,51,818"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F11",
+      "name": "itr_tax_paid",
+      "value": {
+        "type": "decimal",
+        "value": "330218.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c27_itr",
+          "page": 1,
+          "quote": "Total Tax Paid: ₹3,30,218"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F12",
+      "name": "bureau_score",
+      "value": {
+        "type": "int",
+        "value": 790
+      },
+      "unit": "score",
+      "citations": [
+        {
+          "doc_id": "c27_bureau",
+          "page": 1,
+          "quote": "Credit Score: 790 (range 300-900)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F13",
+      "name": "existing_emi_total",
+      "value": {
+        "type": "decimal",
+        "value": "10000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c27_bureau",
+          "page": 2,
+          "quote": "Account 1: Auto Loan | Lender: Fictional Auto Finance Ltd | Status: Active | Sanctioned: ₹3,90,000 | Outstanding: ₹1,24,800 | EMI: ₹10,000"
+        },
+        {
+          "doc_id": "c27_bureau",
+          "page": 2,
+          "quote": "Total monthly EMI (active accounts): ₹10,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F14",
+      "name": "max_dpd_12m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "citations": [
+        {
+          "doc_id": "c27_bureau",
+          "page": 3,
+          "quote": "Maximum DPD in last 12 months (all accounts): 0"
+        }
+      ],
+      "status": "OK"
+    }
+  ],
+  "rule_outputs": [
+    {
+      "rule_id": "R_NET_INCOME",
+      "rule_version": "2026.12-illustrative",
+      "name": "net_monthly_income",
+      "value": {
+        "type": "decimal",
+        "value": "200000.00"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F08"
+      ],
+      "passed": null,
+      "note": "bank salary avg"
+    },
+    {
+      "rule_id": "R_EMI",
+      "rule_version": "2026.12-illustrative",
+      "name": "proposed_emi",
+      "value": {
+        "type": "decimal",
+        "value": "75873"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.50"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F08"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir",
+      "value": {
+        "type": "decimal",
+        "value": "0.4294"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv_cap",
+      "value": {
+        "type": "null",
+        "value": null
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03"
+      ],
+      "passed": null,
+      "note": "PL: not applicable"
+    },
+    {
+      "rule_id": "R_LTV",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv",
+      "value": {
+        "type": "null",
+        "value": null
+      },
+      "unit": "ratio",
+      "input_fact_ids": [],
+      "passed": null,
+      "note": "PL: not applicable"
+    },
+    {
+      "rule_id": "R_ELIGIBLE",
+      "rule_version": "2026.12-illustrative",
+      "name": "eligible_amount",
+      "value": {
+        "type": "decimal",
+        "value": "4000000"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06",
+        "F03"
+      ],
+      "passed": false,
+      "note": ""
+    },
+    {
+      "rule_id": "R_INCOME_MISMATCH",
+      "rule_version": "2026.12-illustrative",
+      "name": "income_mismatch",
+      "value": {
+        "type": "decimal",
+        "value": "0.0089"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F08",
+        "F10",
+        "F11"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BUREAU_SCORE",
+      "rule_version": "2026.12-illustrative",
+      "name": "bureau_score_check",
+      "value": {
+        "type": "int",
+        "value": 790
+      },
+      "unit": "score",
+      "input_fact_ids": [
+        "F12"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_DPD",
+      "rule_version": "2026.12-illustrative",
+      "name": "max_dpd_12m_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "input_fact_ids": [
+        "F14"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BOUNCES",
+      "rule_version": "2026.12-illustrative",
+      "name": "emi_bounce_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "input_fact_ids": [
+        "F09"
+      ],
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "deviations": [
+    "AMOUNT_ABOVE_ELIGIBLE"
+  ],
+  "risk_flags": [
+    "AMOUNT_ABOVE_ELIGIBLE"
+  ],
+  "fact_derivations": {
+    "F01": "verbatim",
+    "F02": "normalised",
+    "F03": "normalised",
+    "F04": "normalised",
+    "F05": "verbatim",
+    "F06": "verbatim",
+    "F07": "normalised",
+    "F08": "mean",
+    "F09": "verbatim",
+    "F10": "normalised",
+    "F11": "normalised",
+    "F12": "verbatim",
+    "F13": "sum",
+    "F14": "verbatim"
+  },
+  "conflicts": {},
+  "injections": [],
+  "expected_recommendation": "REFER",
+  "recommendation_reasons": [
+    "AMOUNT_ABOVE_ELIGIBLE"
+  ]
+}

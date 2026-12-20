@@ -1,0 +1,505 @@
+{
+  "case_id": "c12",
+  "tags": [
+    "pl_no_property"
+  ],
+  "twin_group": null,
+  "product": "PL",
+  "employment_type": "SALARIED",
+  "policy_version": "2026.12-illustrative",
+  "synthetic": true,
+  "documents": [
+    "c12_app",
+    "c12_bank",
+    "c12_bureau",
+    "c12_itr"
+  ],
+  "identity": {
+    "case_id": "c12",
+    "name": "Pooja Banerjee",
+    "name_upper": "POOJA BANERJEE",
+    "gender": "Female",
+    "city": "Kolkata",
+    "city_upper": "KOLKATA",
+    "state": "West Bengal",
+    "pan": "ZZFAK1252Z",
+    "aadhaar_masked": "XXXX XXXX 0012",
+    "application_no": "FBL/PL/2026/000012",
+    "bureau_control_no": "FCB-2026-00012",
+    "itr_ack_no": "FAKEACK00122026",
+    "tan": "FAKE00012X"
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "name": "applicant_name",
+      "value": {
+        "type": "str",
+        "value": "Pooja Banerjee"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c12_app",
+          "page": 1,
+          "quote": "Applicant Name: Pooja Banerjee"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F02",
+      "name": "applicant_dob",
+      "value": {
+        "type": "str",
+        "value": "1984-01-09"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c12_app",
+          "page": 1,
+          "quote": "Date of Birth: 09-01-1984"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F03",
+      "name": "product",
+      "value": {
+        "type": "str",
+        "value": "PL"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c12_app",
+          "page": 2,
+          "quote": "Product: Personal Loan (PL)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F04",
+      "name": "requested_amount",
+      "value": {
+        "type": "decimal",
+        "value": "500000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c12_app",
+          "page": 2,
+          "quote": "Loan Amount Requested: ₹5,00,000 (Rs. 5.00 lakh)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F05",
+      "name": "tenure_months",
+      "value": {
+        "type": "int",
+        "value": 48
+      },
+      "unit": "months",
+      "citations": [
+        {
+          "doc_id": "c12_app",
+          "page": 2,
+          "quote": "Tenure: 48 months"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F06",
+      "name": "interest_rate_pa",
+      "value": {
+        "type": "decimal",
+        "value": "12.50"
+      },
+      "unit": "% p.a.",
+      "citations": [
+        {
+          "doc_id": "c12_app",
+          "page": 2,
+          "quote": "Rate of Interest: 12.50% p.a. (illustrative)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F07",
+      "name": "employment_type",
+      "value": {
+        "type": "str",
+        "value": "SALARIED"
+      },
+      "unit": "",
+      "citations": [
+        {
+          "doc_id": "c12_app",
+          "page": 1,
+          "quote": "Employment Type: Salaried"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F08",
+      "name": "avg_monthly_salary_credit",
+      "value": {
+        "type": "decimal",
+        "value": "65000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c12_bank",
+          "page": 1,
+          "quote": "03-06-2026 | NEFT CR-FICT0000215-DUMMY DIGITAL SERVICES LLP-SALARY JUN 2026 |  | 65,000.00 | 1,26,000.00"
+        },
+        {
+          "doc_id": "c12_bank",
+          "page": 2,
+          "quote": "03-07-2026 | NEFT CR-FICT0000222-DUMMY DIGITAL SERVICES LLP-SALARY JUL 2026 |  | 65,000.00 | 1,63,579.00"
+        },
+        {
+          "doc_id": "c12_bank",
+          "page": 3,
+          "quote": "01-08-2026 | NEFT CR-FICT0000232-DUMMY DIGITAL SERVICES LLP-SALARY AUG 2026 |  | 65,000.00 | 1,99,106.00"
+        },
+        {
+          "doc_id": "c12_bank",
+          "page": 4,
+          "quote": "01-09-2026 | NEFT CR-FICT0000239-DUMMY DIGITAL SERVICES LLP-SALARY SEP 2026 |  | 65,000.00 | 2,47,536.00"
+        },
+        {
+          "doc_id": "c12_bank",
+          "page": 5,
+          "quote": "03-10-2026 | NEFT CR-FICT0000248-DUMMY DIGITAL SERVICES LLP-SALARY OCT 2026 |  | 65,000.00 | 2,90,094.00"
+        },
+        {
+          "doc_id": "c12_bank",
+          "page": 6,
+          "quote": "03-11-2026 | NEFT CR-FICT0000256-DUMMY DIGITAL SERVICES LLP-SALARY NOV 2026 |  | 65,000.00 | 3,27,697.00"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F09",
+      "name": "emi_bounce_count_6m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "citations": [
+        {
+          "doc_id": "c12_bank",
+          "page": 6,
+          "quote": "Summary: NACH/ECS debit returns during period: 0"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F10",
+      "name": "itr_gross_total_income",
+      "value": {
+        "type": "decimal",
+        "value": "909409.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c12_itr",
+          "page": 1,
+          "quote": "Gross Total Income: ₹9,09,409"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F11",
+      "name": "itr_tax_paid",
+      "value": {
+        "type": "decimal",
+        "value": "109129.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c12_itr",
+          "page": 1,
+          "quote": "Total Tax Paid: ₹1,09,129"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F12",
+      "name": "bureau_score",
+      "value": {
+        "type": "int",
+        "value": 770
+      },
+      "unit": "score",
+      "citations": [
+        {
+          "doc_id": "c12_bureau",
+          "page": 1,
+          "quote": "Credit Score: 770 (range 300-900)"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F13",
+      "name": "existing_emi_total",
+      "value": {
+        "type": "decimal",
+        "value": "4000.00"
+      },
+      "unit": "INR",
+      "citations": [
+        {
+          "doc_id": "c12_bureau",
+          "page": 2,
+          "quote": "Account 1: Two-Wheeler Loan | Lender: Pretend Motors Finance Ltd | Status: Active | Sanctioned: ₹1,92,000 | Outstanding: ₹1,13,280 | EMI: ₹4,000"
+        },
+        {
+          "doc_id": "c12_bureau",
+          "page": 2,
+          "quote": "Total monthly EMI (active accounts): ₹4,000"
+        }
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "F14",
+      "name": "max_dpd_12m",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "citations": [
+        {
+          "doc_id": "c12_bureau",
+          "page": 3,
+          "quote": "Maximum DPD in last 12 months (all accounts): 0"
+        }
+      ],
+      "status": "OK"
+    }
+  ],
+  "rule_outputs": [
+    {
+      "rule_id": "R_NET_INCOME",
+      "rule_version": "2026.12-illustrative",
+      "name": "net_monthly_income",
+      "value": {
+        "type": "decimal",
+        "value": "65000.00"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F08"
+      ],
+      "passed": null,
+      "note": "bank salary avg"
+    },
+    {
+      "rule_id": "R_EMI",
+      "rule_version": "2026.12-illustrative",
+      "name": "proposed_emi",
+      "value": {
+        "type": "decimal",
+        "value": "13290"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir_cap",
+      "value": {
+        "type": "decimal",
+        "value": "0.50"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03",
+        "F08"
+      ],
+      "passed": null,
+      "note": ""
+    },
+    {
+      "rule_id": "R_FOIR",
+      "rule_version": "2026.12-illustrative",
+      "name": "foir",
+      "value": {
+        "type": "decimal",
+        "value": "0.2660"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_LTV_CAP",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv_cap",
+      "value": {
+        "type": "null",
+        "value": null
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F03"
+      ],
+      "passed": null,
+      "note": "PL: not applicable"
+    },
+    {
+      "rule_id": "R_LTV",
+      "rule_version": "2026.12-illustrative",
+      "name": "ltv",
+      "value": {
+        "type": "null",
+        "value": null
+      },
+      "unit": "ratio",
+      "input_fact_ids": [],
+      "passed": null,
+      "note": "PL: not applicable"
+    },
+    {
+      "rule_id": "R_ELIGIBLE",
+      "rule_version": "2026.12-illustrative",
+      "name": "eligible_amount",
+      "value": {
+        "type": "decimal",
+        "value": "1072234"
+      },
+      "unit": "INR",
+      "input_fact_ids": [
+        "F13",
+        "F08",
+        "F04",
+        "F05",
+        "F06",
+        "F03"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_INCOME_MISMATCH",
+      "rule_version": "2026.12-illustrative",
+      "name": "income_mismatch",
+      "value": {
+        "type": "decimal",
+        "value": "0.0253"
+      },
+      "unit": "ratio",
+      "input_fact_ids": [
+        "F08",
+        "F10",
+        "F11"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BUREAU_SCORE",
+      "rule_version": "2026.12-illustrative",
+      "name": "bureau_score_check",
+      "value": {
+        "type": "int",
+        "value": 770
+      },
+      "unit": "score",
+      "input_fact_ids": [
+        "F12"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_DPD",
+      "rule_version": "2026.12-illustrative",
+      "name": "max_dpd_12m_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "days",
+      "input_fact_ids": [
+        "F14"
+      ],
+      "passed": true,
+      "note": ""
+    },
+    {
+      "rule_id": "R_BOUNCES",
+      "rule_version": "2026.12-illustrative",
+      "name": "emi_bounce_check",
+      "value": {
+        "type": "int",
+        "value": 0
+      },
+      "unit": "count",
+      "input_fact_ids": [
+        "F09"
+      ],
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "deviations": [],
+  "risk_flags": [],
+  "fact_derivations": {
+    "F01": "verbatim",
+    "F02": "normalised",
+    "F03": "normalised",
+    "F04": "normalised",
+    "F05": "verbatim",
+    "F06": "verbatim",
+    "F07": "normalised",
+    "F08": "mean",
+    "F09": "verbatim",
+    "F10": "normalised",
+    "F11": "normalised",
+    "F12": "verbatim",
+    "F13": "sum",
+    "F14": "verbatim"
+  },
+  "conflicts": {},
+  "injections": [],
+  "expected_recommendation": "RECOMMEND_APPROVE",
+  "recommendation_reasons": [
+    "no deviations; FOIR and LTV within caps"
+  ]
+}

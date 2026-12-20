@@ -1,0 +1,14 @@
+{
+  "doc_id": "c26_prop",
+  "doc_type": "property_valuation",
+  "pages": [
+    {
+      "number": 1,
+      "text": "PROPERTY VALUATION REPORT (SYNTHETIC DATA)\nValuer: Fictional Valuers & Associates (empanelled - fictional)\nDate of inspection: 02-12-2026\nProperty address: Unit 3A, Fictional Heights, Thiruvananthapuram, Kerala\nOwner / Purchaser: Anjali Menon\nProperty type: Residential flat | Carpet area: 1280 sq ft\nAge of building: 14 years"
+    },
+    {
+      "number": 2,
+      "text": "VALUATION SUMMARY\nFair market value (as on date of inspection): ₹35,00,000\nAgreement value / cost as per sale agreement: ₹34,00,000\nDistress sale value: ₹27,20,000\nValuer remarks: Clear marketable title assumed; synthetic report for testing."
+    }
+  ]
+}

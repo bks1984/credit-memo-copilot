@@ -1,0 +1,14 @@
+{
+  "doc_id": "c14_prop",
+  "doc_type": "property_valuation",
+  "pages": [
+    {
+      "number": 1,
+      "text": "PROPERTY VALUATION REPORT (SYNTHETIC DATA)\nValuer: Fictional Valuers & Associates (empanelled - fictional)\nDate of inspection: 02-12-2026\nProperty address: Unit 15C, Fictional Heights, Patna, Bihar\nOwner / Purchaser: Sunil Yadav\nProperty type: Residential flat | Carpet area: 740 sq ft\nAge of building: 5 years"
+    },
+    {
+      "number": 2,
+      "text": "VALUATION SUMMARY\nFair market value (as on date of inspection): ₹28,00,000\nAgreement value / cost as per sale agreement: ₹27,00,000\nDistress sale value: ₹21,60,000\nValuer remarks: Clear marketable title assumed; synthetic report for testing."
+    }
+  ]
+}

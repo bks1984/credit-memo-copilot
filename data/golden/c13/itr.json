@@ -1,0 +1,14 @@
+{
+  "doc_id": "c13_itr",
+  "doc_type": "itr",
+  "pages": [
+    {
+      "number": 1,
+      "text": "INCOME TAX RETURN ACKNOWLEDGEMENT - ITR-1 (SAHAJ) (SYNTHETIC DATA)\nAssessment Year: 2026-27 | Financial Year: 2025-26\nName: Sneha Patil\nPAN: ZZFAK1363Z\nStatus: Individual | Residential status: Resident\nGross Total Income: ₹15,90,545\nDeductions under Chapter VI-A: ₹0 (new regime)\nTotal Income: ₹15,90,545\nTotal Tax Paid: ₹1,90,865\nAcknowledgement No: FAKEACK00132026 | Filed on: 28-07-2026"
+    },
+    {
+      "number": 2,
+      "text": "FORM 16 PART B - SUMMARY (SYNTHETIC DATA)\nEmployer: Acme Fictional Solutions Pvt Ltd | TAN: FAKE00013X\nGross Salary u/s 17(1): ₹16,65,545\nStandard deduction u/s 16(ia): ₹75,000\nIncome chargeable under the head Salaries: ₹15,90,545\nTax deducted at source (TDS): ₹1,90,865"
+    }
+  ]
+}

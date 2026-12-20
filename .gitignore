@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Runtime artefacts
+audit/
+*.audit.jsonl
+audit_log*.jsonl
+logs/
+evals/out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Per-run eval metadata (timestamps, machine latency) - volatile, not committed
+evals/results/run_info.json
+
+# Hypothesis
+.hypothesis/

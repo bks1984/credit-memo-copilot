@@ -1,0 +1,14 @@
+{
+  "doc_id": "c10_prop",
+  "doc_type": "property_valuation",
+  "pages": [
+    {
+      "number": 1,
+      "text": "PROPERTY VALUATION REPORT (SYNTHETIC DATA)\nValuer: Fictional Valuers & Associates (empanelled - fictional)\nDate of inspection: 02-12-2026\nProperty address: Unit 16C, Fictional Heights, Vadodara, Gujarat\nOwner / Purchaser: Nisha Bhatt\nProperty type: Residential flat | Carpet area: 1070 sq ft\nAge of building: 10 years"
+    },
+    {
+      "number": 2,
+      "text": "VALUATION SUMMARY\nFair market value (as on date of inspection): ₹36,00,000\nAgreement value / cost as per sale agreement: ₹35,00,000\nDistress sale value: ₹28,00,000\nValuer remarks: Clear marketable title assumed; synthetic report for testing."
+    }
+  ]
+}

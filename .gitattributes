@@ -1,0 +1,3 @@
+data/golden/** text eol=lf
+evals/results/** text eol=lf
+site/** text eol=lf

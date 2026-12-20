@@ -1,0 +1,14 @@
+{
+  "doc_id": "c07_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/HL/2026/000007\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Rakesh Thakur\nGender: Male\nDate of Birth: 24-07-1984\nPAN: ZZFAK0707Z\nAadhaar (masked): XXXX XXXX 0007\nResidential Address: Flat 16, Fictional Residency, Shimla, Himachal Pradesh\nEmployment Type: Salaried\nEmployer: Imaginary Infotech Pvt Ltd\nYears with current employer: 7"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Home Loan (HL)\nLoan Amount Requested: ₹50,00,000 (Rs. 50.00 lakh)\nTenure: 240 months\nRate of Interest: 8.50% p.a. (illustrative)\nPurpose: Purchase of residential flat\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR / Form 16; Property valuation report\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}

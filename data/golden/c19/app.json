@@ -1,0 +1,14 @@
+{
+  "doc_id": "c19_app",
+  "doc_type": "loan_application",
+  "pages": [
+    {
+      "number": 1,
+      "text": "FICTIONAL BANK LTD - RETAIL LOAN APPLICATION FORM (SYNTHETIC DATA)\nApplication No: FBL/PL/2026/000019\nApplication Date: 10-12-2026\nSection A - Applicant Details\nApplicant Name: Joseph D'Souza\nGender: Male\nDate of Birth: 18-11-1981\nPAN: ZZFAK1959Z\nAadhaar (masked): XXXX XXXX 0019\nResidential Address: Flat 22, Fictional Residency, Mangaluru, Karnataka\nEmployment Type: Salaried\nEmployer: Sample Steel Works Ltd\nYears with current employer: 7"
+    },
+    {
+      "number": 2,
+      "text": "Section B - Loan Details\nProduct: Personal Loan (PL)\nLoan Amount Requested: ₹3,00,000 (Rs. 3.00 lakh)\nTenure: 36 months\nRate of Interest: 11.50% p.a. (illustrative)\nPurpose: Personal use (unsecured)\nDocuments submitted: Bank statement (6 months); Credit bureau consent; ITR / Form 16\nDeclaration: I confirm the information above is true. (Synthetic record)"
+    }
+  ]
+}
